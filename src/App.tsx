@@ -15,6 +15,7 @@ import { BlogPage } from '@/pages/BlogPage'
 import { ProfilePage } from '@/pages/ProfilePage'
 import { AuthCallback } from '@/components/auth/AuthCallback'
 import { ProtectedRoute } from '@/components/auth/ProtectedRoute'
+import { WelcomeModal } from '@/components/WelcomeModal'
 
 function App() {
   return (
@@ -22,6 +23,7 @@ function App() {
       <AuthProvider>
         <Router>
           <div className="min-h-screen bg-streaming-dark">
+            <WelcomeModal />
             <Navbar />
             <main className="pt-16">
               <Routes>
